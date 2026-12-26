@@ -6,7 +6,7 @@
 - [x] I'm enthusiast & Developer
 - [x] Fluent: Rust, C++ (basic), Python
 - [x] I’m developing a powerful project
-- [x] Crates.io: https://crates.io/users/AlexeyKhfzv
+- [x] See my crates on [Crates.io](https://crates.io/users/AlexeyKhfzv)
 
 <p align="center">
   <a href="https://skillicons.dev">
