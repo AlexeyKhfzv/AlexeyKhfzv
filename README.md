@@ -10,6 +10,6 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,py,cpp,zed,github" />
+    <img src="https://skillicons.dev/icons?i=rust,py,cpp,linux,raspberrypi,github" />
   </a>
 </p>
