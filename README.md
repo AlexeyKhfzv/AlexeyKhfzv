@@ -1,14 +1,15 @@
 ![github_image](github_image1.jpg)
 
 ---
-<h1 align="center"> Hi everyone 👋 </h1>
+<h1 align="center"> Welcome! </h1>
 
-- [x] I'm novice Developer
-- [x] I'm currently learning Rust language
-- [x] I love challenging and interesting projects
+- [x] I'm enthusiast & Developer
+- [x] Fluent: Rust, C++ (basic), Python
+- [x] I’m developing a powerful project
+- [x] Crates.io: https://crates.io/users/AlexeyKhfzv
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,py,vscode,github" />
+    <img src="https://skillicons.dev/icons?i=rust,py,cpp,zed,github" />
   </a>
 </p>
